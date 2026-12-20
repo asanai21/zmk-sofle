@@ -26,7 +26,7 @@ layers:
   - I
   - O
   - P
-  - {t: '-', s: _}
+  - {t: \, s: '|'}
   - $$mdi:apple-keyboard-caps$$
   - A
   - S
@@ -119,8 +119,8 @@ layers:
   - F12
   - {t: '$$mdi:transfer$$', type: trans}
   - $$mdi:volume-off$$
-  - '&deb_dec'
-  - '&deb_inc'
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {type: held}
   - {t: '$$mdi:transfer$$', type: trans}
@@ -328,9 +328,3 @@ layers:
 combos:
 - p: [14, 28, 40]
   k: '&soft_off'
-- p: [30, 31]
-  k: '&ng_on'
-  l: [LAYER0]
-- p: [28, 29]
-  k: '&ng_off'
-  l: [LAYER0, LAYER1]
