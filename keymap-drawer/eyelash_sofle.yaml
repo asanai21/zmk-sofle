@@ -26,7 +26,7 @@ layers:
   - I
   - O
   - P
-  - {t: '-', s: Sft+INT1}
+  - {t: KP MINUS, s: Sft+INT1}
   - $$mdi:apple-keyboard-caps$$
   - A
   - S
@@ -57,11 +57,11 @@ layers:
   - $$mdi:apple-keyboard-control$$
   - $$mdi:apple-keyboard-command$$
   - $$mdi:apple-keyboard-option$$
-  - $$mdi:keyboard-space$$
+  - {t: '$$mdi:keyboard-space$$', h: '$$mdi:apple-keyboard-shift$$'}
   - {t: '$$mdi:keyboard-return$$', type: enter}
   - {t: '$$mdi:keyboard-return$$', type: enter}
   - {t: '$$mdi:keyboard-return$$', type: enter}
-  - $$mdi:keyboard-space$$
+  - {t: '$$mdi:keyboard-space$$', h: '$$mdi:apple-keyboard-shift$$'}
   - LAYER2
   - $$mdi:apple-keyboard-shift$$
   - $$mdi:backspace-reverse-outline$$
@@ -91,7 +91,7 @@ layers:
   - '&ng I'
   - '&ng O'
   - '&ng P'
-  - {t: '-', s: Sft+INT1}
+  - {t: KP MINUS, s: Sft+INT1}
   - $$mdi:apple-keyboard-caps$$
   - '&ng A'
   - '&ng S'
