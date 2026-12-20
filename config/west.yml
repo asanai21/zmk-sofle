@@ -8,6 +8,8 @@ manifest:
       url-base: https://github.com/cormoran
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+    - name: eswai # ここを追加
+      url-base: https://github.com/eswai
 
   projects:
     - name: zmk
@@ -15,6 +17,9 @@ manifest:
       revision: main+dya
       import: app/west.yml
       clone-depth: 1
+    - name: zmk-naginata # ここを追加
+      remote: eswai
+      revision: main
     - name: zephyr
       remote: cormoran
       revision: v4.1.0+zmk-fixes+nrf-half-duplex-uart
@@ -56,6 +61,7 @@ manifest:
       import: true
     - name: zmk-feature-runtime-tapdance
       import: true
+
 
   self:
     path: config
