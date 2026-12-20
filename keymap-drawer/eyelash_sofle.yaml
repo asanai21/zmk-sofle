@@ -3,16 +3,16 @@ layers:
   LAYER0:
   - $$mdi:keyboard-esc$$
   - {t: '1', s: '!'}
-  - '&JIS_2_KEY_US'
+  - {t: '2', s: '['}
   - {t: '3', s: '#'}
   - {t: '4', s: $}
   - {t: '5', s: '%'}
   - $$mdi:arrow-up-bold$$
-  - '&JIS_6_KEY_US'
-  - '&JIS_7_KEY_US'
-  - '&JIS_8_KEY_US'
-  - '&JIS_9_KEY_US'
-  - '&JIS_0_KEY_US'
+  - {t: '6', s: '='}
+  - {t: '7', s: Sft+6}
+  - {t: '8', s: Sft+'}
+  - {t: '9', s: Sft+8}
+  - {t: '0', s: Sft+9}
   - {t: '$$mdi:backspace$$', type: backspace}
   - $$mdi:keyboard-tab$$
   - Q
@@ -26,7 +26,7 @@ layers:
   - I
   - O
   - P
-  - '&JIS_minus_KEY_US'
+  - {t: '-', s: Sft+INT1}
   - $$mdi:apple-keyboard-caps$$
   - A
   - S
@@ -38,8 +38,8 @@ layers:
   - J
   - K
   - L
-  - '&JIS_colon_KEY_US'
-  - '&JIS_quot_KEY_US'
+  - {t: ;, s: ''''}
+  - {t: Sft+7, s: Sft+2}
   - $$mdi:apple-keyboard-shift$$
   - Z
   - X
@@ -52,7 +52,7 @@ layers:
   - {t: ',', s: <}
   - {t: ., s: '>'}
   - {t: /, s: '?'}
-  - '&JIS_plus_KEY_US'
+  - {t: Sft+-, s: Sft+;}
   - $$mdi:volume-off$$
   - $$mdi:apple-keyboard-control$$
   - $$mdi:apple-keyboard-command$$
@@ -68,16 +68,16 @@ layers:
   LAYER1:
   - $$mdi:keyboard-esc$$
   - {t: '1', s: '!'}
-  - '&JIS_2_KEY_US'
+  - {t: '2', s: '['}
   - {t: '3', s: '#'}
   - {t: '4', s: $}
   - {t: '5', s: '%'}
   - $$mdi:arrow-up-bold$$
-  - '&JIS_6_KEY_US'
-  - '&JIS_7_KEY_US'
-  - '&JIS_8_KEY_US'
-  - '&JIS_9_KEY_US'
-  - '&JIS_0_KEY_US'
+  - {t: '6', s: '='}
+  - {t: '7', s: Sft+6}
+  - {t: '8', s: Sft+'}
+  - {t: '9', s: Sft+8}
+  - {t: '0', s: Sft+9}
   - {t: '$$mdi:backspace$$', type: backspace}
   - $$mdi:keyboard-tab$$
   - Q
@@ -91,7 +91,7 @@ layers:
   - I
   - O
   - P
-  - '&JIS_minus_KEY_US'
+  - {t: '-', s: Sft+INT1}
   - $$mdi:apple-keyboard-caps$$
   - A
   - S
@@ -103,8 +103,8 @@ layers:
   - J
   - K
   - L
-  - '&JIS_colon_KEY_US'
-  - '&JIS_quot_KEY_US'
+  - {t: ;, s: ''''}
+  - {t: Sft+7, s: Sft+2}
   - $$mdi:apple-keyboard-shift$$
   - Z
   - X
@@ -117,7 +117,7 @@ layers:
   - {t: ',', s: <}
   - {t: ., s: '>'}
   - {t: /, s: '?'}
-  - '&JIS_plus_KEY_US'
+  - {t: Sft+-, s: Sft+;}
   - $$mdi:volume-off$$
   - $$mdi:apple-keyboard-control$$
   - $$mdi:apple-keyboard-command$$
