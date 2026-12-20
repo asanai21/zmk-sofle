@@ -69,6 +69,96 @@
             #sensor-binding-cells = <0>;
             tap-ms = <0>;
         };
+
+        JIS_2_KEY_US: JIS_2_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_2_KEY_US";
+            bindings = <&kp N2>, <&kp LEFT_BRACKET>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_6_KEY_US: JIS_6_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_6_KEY_US";
+            bindings = <&kp NUMBER_6>, <&kp EQUAL>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_7_KEY_US: JIS_7_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_7_KEY_US";
+            bindings = <&kp N7>, <&kp LS(NUMBER_6)>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_8_KEY_US: JIS_8_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_8_KEY_US";
+            bindings = <&kp N8>, <&kp LS(SINGLE_QUOTE)>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_9_KEY_US: JIS_9_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_9_KEY_US";
+            bindings = <&kp N9>, <&kp LS(N8)>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_0_KEY_US: JIS_0_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_0_KEY_US";
+            bindings = <&kp N0>, <&kp LS(N9)>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_minus_KEY_US: JIS_minus_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_MINUS_KEY_US";
+            bindings = <&kp MINUS>, <&kp LS(INT1)>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_plus_KEY_US: JIS_plus_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_PLUS_KEY_US";
+            bindings = <&kp LS(MINUS)>, <&kp LS(SEMI)>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_colon_KEY_US: JIS_colon_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_COLON_KEY_US";
+            bindings = <&kp SEMICOLON>, <&kp SINGLE_QUOTE>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_quot_KEY_US: JIS_quot_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_QUOT_KEY_US";
+            bindings = <&kp LS(N7)>, <&kp LS(N2)>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
     };
 
     combos {
