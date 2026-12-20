@@ -222,7 +222,7 @@
 &kp TAB           &kp Q      &kp W          &kp E         &kp R      &kp T                   &kp DOWN_ARROW   &kp Y                  &kp U          &kp I          &kp O            &kp P              &JIS_minus_KEY_US
 &kp CAPS          &kp A      &kp S          &kp D         &kp F      &kp G                   &kp LEFT_ARROW   &kp H                  &kp J          &kp K          &kp L            &JIS_colon_KEY_US  &JIS_quot_KEY_US
 &kp LEFT_CONTROL  &kp Z      &kp X          &kp C         &kp V      &kp B                   &kp RIGHT_ARROW  &kp N                  &kp M          &kp COMMA      &kp DOT          &kp FSLH           &JIS_plus_KEY_US
-&kp C_MUTE        &kp LCTRL  &kp LEFT_GUI   &kp LEFT_ALT  &kp ENTER  &mt LEFT_SHIFT SPACE    &kp ENTER        &mt RIGHT_SHIFT SPACE  &kp ENTER      &mo 2          &kp RIGHT_SHIFT  &kp DELETE
+&kp C_MUTE        &kp LEFT_ALT   &kp LEFT_GUI   &mo 2  &kp ENTER  &mt LEFT_SHIFT SPACE    &kp ENTER        &mt RIGHT_SHIFT SPACE  &kp ENTER      &mo 3          &kp RIGHT_SHIFT  &kp DELETE
             >;
 
             sensor-bindings = <&rsr_vol &rsr_trans>;
@@ -235,7 +235,7 @@
 &kp TAB           &ng Q      &ng W          &ng E         &ng R      &ng T        &kp DOWN_ARROW   &ng Y          &ng U          &ng I          &ng O            &ng P          &JIS_minus_KEY_US
 &kp CAPS          &ng A      &ng S          &ng D         &ng F      &ng G        &kp LEFT_ARROW   &ng H          &ng J          &ng K          &ng L            &ng SEMI       &JIS_quot_KEY_US
 &kp LEFT_CONTROL  &ng Z      &ng X          &ng C         &ng V      &ng B        &kp RIGHT_ARROW  &ng N          &ng M          &ng COMMA      &ng DOT          &ng SLASH      &JIS_plus_KEY_US
-&kp C_MUTE        &kp LCTRL  &kp LEFT_GUI   &kp LEFT_ALT  &kp ENTER  &kp ENTER    &kp ENTER        &kp ENTER      &kp ENTER      &mo 3          &kp RIGHT_SHIFT  &kp DELETE
+&kp C_MUTE        &kp LEFT_ALT   &kp LEFT_GUI   &mo 2  &kp ENTER  &ng SPACE    &kp ENTER        &ng SPACE      &kp ENTER      &mo 3          &kp RIGHT_SHIFT  &kp DELETE
             >;
 
             sensor-bindings = <&rsr_vol &rsr_trans>;
