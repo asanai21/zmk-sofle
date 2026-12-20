@@ -26,7 +26,7 @@ layers:
   - I
   - O
   - P
-  - {t: \, s: '|'}
+  - {t: '-', s: _}
   - $$mdi:apple-keyboard-caps$$
   - A
   - S
@@ -328,3 +328,9 @@ layers:
 combos:
 - p: [14, 28, 40]
   k: '&soft_off'
+- p: [30, 31]
+  k: '&ng_on'
+  l: [LAYER0]
+- p: [28, 29]
+  k: '&ng_off'
+  l: [LAYER0, LAYER1]
