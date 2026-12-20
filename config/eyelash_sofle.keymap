@@ -232,10 +232,10 @@
         layer_1 {
             bindings = <
 &kp ESC     &kp N1     &JIS_2_KEY_US  &kp N3        &kp N4     &kp N5    &kp UP_ARROW     &JIS_6_KEY_US  &JIS_7_KEY_US  &JIS_8_KEY_US  &JIS_9_KEY_US    &JIS_0_KEY_US      &kp BACKSPACE
-&kp TAB     &kp Q      &kp W          &kp E         &kp R      &kp T     &kp DOWN_ARROW   &kp Y          &kp U          &kp I          &kp O            &kp P              &JIS_minus_KEY_US
-&kp CAPS    &kp A      &kp S          &kp D         &kp F      &kp G     &kp LEFT_ARROW   &kp H          &kp J          &kp K          &kp L            &JIS_colon_KEY_US  &JIS_quot_KEY_US
-&kp LSHFT   &kp Z      &kp X          &kp C         &kp V      &kp B     &kp RIGHT_ARROW  &kp N          &kp M          &kp COMMA      &kp DOT          &kp FSLH           &JIS_plus_KEY_US
-&kp C_MUTE  &kp LCTRL  &kp LEFT_GUI   &kp LEFT_ALT  &kp SPACE  &mo 1     &kp ENTER        &kp ENTER      &kp SPACE      &mo 2          &kp RIGHT_SHIFT  &kp DELETE
+&kp TAB     &ng Q      &ng W          &ng E         &ng R      &ng T     &kp DOWN_ARROW   &ng Y          &ng U          &ng I          &ng O            &ng P              &JIS_minus_KEY_US
+&kp CAPS    &ng A      &ng S          &ng D         &ng F      &ng G     &kp LEFT_ARROW   &ng H          &ng J          &ng K          &ng L            &ng SEMI           &JIS_quot_KEY_US
+&kp LSHFT   &ng Z      &ng X          &ng C         &ng V      &ng B     &kp RIGHT_ARROW  &ng N          &ng M          &ng COMMA      &ng DOT          &ng SLASH          &JIS_plus_KEY_US
+&kp C_MUTE  &kp LCTRL  &kp LEFT_GUI   &kp LEFT_ALT  &ng SPACE  &mo 2     &kp ENTER        &kp ENTER      &ng SPACE      &mo 3          &kp RIGHT_SHIFT  &kp DELETE
             >;
 
             sensor-bindings = <&rsr_vol &rsr_trans>;
